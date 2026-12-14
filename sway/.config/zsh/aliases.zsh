@@ -16,6 +16,19 @@ alias stop='sudo systemctl stop'
 
 alias ff='fastfetch'
 
+# Parallel download for large files
+alias dlp='aria2c \
+  --dir="$HOME/Downloads" \
+  --continue=true \
+  --split=8 \
+  --max-connection-per-server=8 \
+  --min-split-size=10M \
+  --max-tries=5 \
+  --retry-wait=5 \
+  --connect-timeout=20 \
+  --timeout=60 \
+  --check-certificate=true'
+
 # ============================
 # Sway
 # ============================
